@@ -1,0 +1,26 @@
+{
+  "name": "dot-prem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paglazoro60/dot-prem.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/paglazoro60/dot-prem/issues"
+  },
+  "homepage": "https://github.com/paglazoro60/dot-prem#readme",
+  "devDependencies": {
+    "wrangler": "^4.107.0"
+  }
+}
