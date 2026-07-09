@@ -5,5 +5,5 @@
   "workers_dev": true
 [[kv_namespaces]]
 binding = "LICENSES"
-id = "PUT_YOUR_KV_NAMESPACE_ID_HERE"
+id = "7f4639fbd0644e6288a15c24dae82807"
 }
