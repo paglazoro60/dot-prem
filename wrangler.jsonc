@@ -3,4 +3,7 @@
   "main": "src/index.js",
   "compatibility_date": "2026-06-08",
   "workers_dev": true
+[[kv_namespaces]]
+binding = "LICENSES"
+id = "PUT_YOUR_KV_NAMESPACE_ID_HERE"
 }
