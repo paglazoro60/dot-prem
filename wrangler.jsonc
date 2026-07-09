@@ -2,8 +2,11 @@
   "name": "dor-prem",
   "main": "src/index.js",
   "compatibility_date": "2026-06-08",
-  "workers_dev": true
-[kv_namespaces]
-binding = "LICENSES"
-id = "7f4639fbd0644e6288a15c24dae82807"
+  "workers_dev": true,
+  "kv_namespaces": [
+    {
+      "binding": "LICENSES",
+      "id": "PUT_YOUR_KV_NAMESPACE_ID_HERE"
+    }
+  ]
 }
